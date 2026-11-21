@@ -1,6 +1,6 @@
 {
-  "registryVersion": "5.488",
-  "updatedAt": "2026-11-15",
+  "registryVersion": "5.489",
+  "updatedAt": "2026-11-21",
   "owner": "sjgant80-hub",
   "hub": "https://www.ai-nativesolutions.com",
   "paymentDefaults": {
@@ -8180,6 +8180,45 @@
       "url": "https://sjgant80-hub.github.io/docdecdemo/",
       "shipped": "2026-11-14",
       "prime": 14627
+    },
+    {
+      "name": "estate-genome",
+      "kind": "app",
+      "purpose": "The birth check: a part is admitted as a cell only when it describes itself, proves or refuses, can be shed reversibly, and refuses past its lane.",
+      "source": "https://github.com/sjgant80-hub/estate-genome",
+      "status": "live",
+      "autoDetected": true,
+      "discoveredAt": "2026-11-21",
+      "payment": {
+        "hub": "https://www.ai-nativesolutions.com/#pricing",
+        "stripe_lite": "https://buy.stripe.com/REPLACE_lite",
+        "stripe_pro": "https://buy.stripe.com/REPLACE_pro",
+        "stripe_enterprise": "https://buy.stripe.com/REPLACE_enterprise",
+        "paypal": "https://paypal.me/sjgant80",
+        "github_sponsors": "https://github.com/sponsors/sjgant80-hub",
+        "accepted": [
+          "stripe",
+          "visa",
+          "mastercard",
+          "paypal",
+          "apple_pay",
+          "github_sponsors"
+        ],
+        "tiers": {
+          "lite": {
+            "label": "Lite · brand + config"
+          },
+          "pro": {
+            "label": "Pro · custom agents + compliance"
+          },
+          "enterprise": {
+            "label": "Enterprise · white-label + sync"
+          }
+        }
+      },
+      "url": "https://sjgant80-hub.github.io/estate-genome/",
+      "shipped": "2026-11-20",
+      "prime": 14629
     }
   ],
   "apis": [

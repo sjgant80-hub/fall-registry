@@ -1,6 +1,6 @@
 {
-  "registryVersion": "5.492",
-  "updatedAt": "2026-12-03",
+  "registryVersion": "5.493",
+  "updatedAt": "2026-12-10",
   "owner": "sjgant80-hub",
   "hub": "https://www.ai-nativesolutions.com",
   "paymentDefaults": {
@@ -8336,6 +8336,45 @@
       "url": "https://sjgant80-hub.github.io/assertion-store/",
       "shipped": "2026-12-03",
       "prime": 14653
+    },
+    {
+      "name": "ai-black-box",
+      "kind": "app",
+      "purpose": "A tamper-evident flight recorder for autonomous AI agents, with replay: find the instruction, memory or permission that made one decision go wrong. Synthetic incidents only.",
+      "source": "https://github.com/sjgant80-hub/ai-black-box",
+      "status": "live",
+      "autoDetected": true,
+      "discoveredAt": "2026-12-10",
+      "payment": {
+        "hub": "https://www.ai-nativesolutions.com/#pricing",
+        "stripe_lite": "https://buy.stripe.com/REPLACE_lite",
+        "stripe_pro": "https://buy.stripe.com/REPLACE_pro",
+        "stripe_enterprise": "https://buy.stripe.com/REPLACE_enterprise",
+        "paypal": "https://paypal.me/sjgant80",
+        "github_sponsors": "https://github.com/sponsors/sjgant80-hub",
+        "accepted": [
+          "stripe",
+          "visa",
+          "mastercard",
+          "paypal",
+          "apple_pay",
+          "github_sponsors"
+        ],
+        "tiers": {
+          "lite": {
+            "label": "Lite · brand + config"
+          },
+          "pro": {
+            "label": "Pro · custom agents + compliance"
+          },
+          "enterprise": {
+            "label": "Enterprise · white-label + sync"
+          }
+        }
+      },
+      "url": "https://sjgant80-hub.github.io/ai-black-box/",
+      "shipped": "2026-12-09",
+      "prime": 14657
     }
   ],
   "apis": [
@@ -20039,6 +20078,45 @@
       "status": "auto-detected",
       "autoDetected": true,
       "prime": 13901
+    },
+    {
+      "name": "ai-continuity-engine",
+      "kind": "sdk",
+      "purpose": "A tested disaster-recovery plan for the AI your operation runs on: when a provider vanishes, it switches, carries the state across, and says exactly what got worse.",
+      "source": "https://github.com/sjgant80-hub/ai-continuity-engine",
+      "status": "live",
+      "autoDetected": true,
+      "discoveredAt": "2026-12-10",
+      "payment": {
+        "hub": "https://www.ai-nativesolutions.com/#pricing",
+        "stripe_lite": "https://buy.stripe.com/REPLACE_lite",
+        "stripe_pro": "https://buy.stripe.com/REPLACE_pro",
+        "stripe_enterprise": "https://buy.stripe.com/REPLACE_enterprise",
+        "paypal": "https://paypal.me/sjgant80",
+        "github_sponsors": "https://github.com/sponsors/sjgant80-hub",
+        "accepted": [
+          "stripe",
+          "visa",
+          "mastercard",
+          "paypal",
+          "apple_pay",
+          "github_sponsors"
+        ],
+        "tiers": {
+          "lite": {
+            "label": "Lite · brand + config"
+          },
+          "pro": {
+            "label": "Pro · custom agents + compliance"
+          },
+          "enterprise": {
+            "label": "Enterprise · white-label + sync"
+          }
+        }
+      },
+      "url": "https://sjgant80-hub.github.io/ai-continuity-engine/",
+      "shipped": "2026-12-09",
+      "prime": 14669
     }
   ],
   "research": [

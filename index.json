@@ -1,6 +1,6 @@
 {
-  "registryVersion": "5.493",
-  "updatedAt": "2026-12-10",
+  "registryVersion": "5.494",
+  "updatedAt": "2026-12-15",
   "owner": "sjgant80-hub",
   "hub": "https://www.ai-nativesolutions.com",
   "paymentDefaults": {
@@ -8375,6 +8375,123 @@
       "url": "https://sjgant80-hub.github.io/ai-black-box/",
       "shipped": "2026-12-09",
       "prime": 14657
+    },
+    {
+      "name": "agent-audit-conformance",
+      "kind": "app",
+      "purpose": "Checks an AI agent's audit log against the IETF agent-audit-trail draft, then re-runs the recorded decisions to show the log is true, not just unedited.",
+      "source": "https://github.com/sjgant80-hub/agent-audit-conformance",
+      "status": "live",
+      "autoDetected": true,
+      "discoveredAt": "2026-12-15",
+      "payment": {
+        "hub": "https://www.ai-nativesolutions.com/#pricing",
+        "stripe_lite": "https://buy.stripe.com/REPLACE_lite",
+        "stripe_pro": "https://buy.stripe.com/REPLACE_pro",
+        "stripe_enterprise": "https://buy.stripe.com/REPLACE_enterprise",
+        "paypal": "https://paypal.me/sjgant80",
+        "github_sponsors": "https://github.com/sponsors/sjgant80-hub",
+        "accepted": [
+          "stripe",
+          "visa",
+          "mastercard",
+          "paypal",
+          "apple_pay",
+          "github_sponsors"
+        ],
+        "tiers": {
+          "lite": {
+            "label": "Lite · brand + config"
+          },
+          "pro": {
+            "label": "Pro · custom agents + compliance"
+          },
+          "enterprise": {
+            "label": "Enterprise · white-label + sync"
+          }
+        }
+      },
+      "url": "https://sjgant80-hub.github.io/agent-audit-conformance/",
+      "shipped": "2026-12-14",
+      "prime": 14683
+    },
+    {
+      "name": "ai-public-interest-auditor",
+      "kind": "app",
+      "purpose": "An independent public record for AI systems in public services, a check that promised savings were real, and a reader that finds the same failure across departments. All data invented.",
+      "source": "https://github.com/sjgant80-hub/ai-public-interest-auditor",
+      "status": "live",
+      "autoDetected": true,
+      "discoveredAt": "2026-12-15",
+      "payment": {
+        "hub": "https://www.ai-nativesolutions.com/#pricing",
+        "stripe_lite": "https://buy.stripe.com/REPLACE_lite",
+        "stripe_pro": "https://buy.stripe.com/REPLACE_pro",
+        "stripe_enterprise": "https://buy.stripe.com/REPLACE_enterprise",
+        "paypal": "https://paypal.me/sjgant80",
+        "github_sponsors": "https://github.com/sponsors/sjgant80-hub",
+        "accepted": [
+          "stripe",
+          "visa",
+          "mastercard",
+          "paypal",
+          "apple_pay",
+          "github_sponsors"
+        ],
+        "tiers": {
+          "lite": {
+            "label": "Lite · brand + config"
+          },
+          "pro": {
+            "label": "Pro · custom agents + compliance"
+          },
+          "enterprise": {
+            "label": "Enterprise · white-label + sync"
+          }
+        }
+      },
+      "url": "https://sjgant80-hub.github.io/ai-public-interest-auditor/",
+      "shipped": "2026-12-14",
+      "prime": 14699
+    },
+    {
+      "name": "ai-sovereign-identity",
+      "kind": "app",
+      "purpose": "A signed identity for every AI agent and enforced tiered authority: who made it, who owns it, what it may do alone, revoked or not, and a history anyone can re-audit. Grown on perimeter-post.",
+      "source": "https://github.com/sjgant80-hub/ai-sovereign-identity",
+      "status": "live",
+      "autoDetected": true,
+      "discoveredAt": "2026-12-15",
+      "payment": {
+        "hub": "https://www.ai-nativesolutions.com/#pricing",
+        "stripe_lite": "https://buy.stripe.com/REPLACE_lite",
+        "stripe_pro": "https://buy.stripe.com/REPLACE_pro",
+        "stripe_enterprise": "https://buy.stripe.com/REPLACE_enterprise",
+        "paypal": "https://paypal.me/sjgant80",
+        "github_sponsors": "https://github.com/sponsors/sjgant80-hub",
+        "accepted": [
+          "stripe",
+          "visa",
+          "mastercard",
+          "paypal",
+          "apple_pay",
+          "github_sponsors"
+        ],
+        "tiers": {
+          "lite": {
+            "label": "Lite · brand + config"
+          },
+          "pro": {
+            "label": "Pro · custom agents + compliance"
+          },
+          "enterprise": {
+            "label": "Enterprise · white-label + sync"
+          }
+        }
+      },
+      "url": "https://sjgant80-hub.github.io/ai-sovereign-identity/",
+      "shipped": "2026-12-14",
+      "prime": 14713
     }
   ],
   "apis": [
